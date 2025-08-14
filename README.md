@@ -1,8 +1,16 @@
-# React + Vite
+# Fanatic
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A lightweight starter template to kick off React projects using Vite with built-in support for ESLint and hot module replacement (HMR).
 
-Currently, two official plugins are available:
+##  Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+-  React powered by Vite for ultra-fast development build and HMR.
+-  ESLint integration to keep your code clean and consistent.
+-  Ready-to-go configuration with sensible defaults.
+
+##  Getting Started
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/moham60/Fanatic.git
+   cd Fanatic

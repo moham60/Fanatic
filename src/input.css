@@ -1,0 +1,83 @@
+@import "tailwindcss";
+@font-face {
+    font-family: "KhulaBold";
+    src: url("./assets/fonts/Khula-ExtraBold.ttf");
+}
+html {
+  scroll-behavior: smooth;
+}
+@font-face {
+    font-family: "KhulaRegular";
+    src: url("./assets/fonts/Khula-Regular.ttf");
+}
+@font-face {
+    font-family: "KhulaSemiBold";
+    src: url("./assets/fonts/Khula-SemiBold.ttf");
+}
+body{
+    font-family: "KhulaRegular","sans serif";
+    font-weight: 500;
+}
+h1,h2,h3{
+     font-family: "KhulaBold","sans serif";
+        
+}
+h4,h5,h6{
+    font-family: "KhulaSemiBold","sans serif";
+}
+
+.active{
+    color: #7620FF;
+    border-bottom: 2px solid #7620FF;
+    padding: 4px 10px;
+    transition: 0.8s ease;
+    
+}
+
+.Creativity .inner,.Creativity2 .inner{
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.Creativity2 .inner
+{
+flex-direction: column;
+}
+
+
+
+@media (min-width:1116px){
+.Creativity .right{
+    position: absolute;
+    right: 20px;
+}
+.Creativity2 .left{
+    position: absolute;
+    left: 0;
+}
+
+.Creativity .inner,.Creativity2 .inner{
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+}
+
+
+@media (max-width:768px){
+    body{
+        font-size: 14px;
+    }
+}
+@media (max-width:468px){
+    body{
+        font-size: 12px !important;
+    }
+    h1{
+        font-size: 2rem !important;
+        text-align: center !important;
+    }
+}
+
